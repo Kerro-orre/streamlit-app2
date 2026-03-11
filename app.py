@@ -19,6 +19,11 @@ if page == "Dashboard":
 
     st.title("🍎 FodKer: For Daily Food & Nutrition Tracker")
 
+st.image(
+    "https://images.unsplash.com/photo-1498837167922-ddd27525d352",
+    use_container_width=True
+)
+
     st.subheader("Track what you eat every day")
 
     st.write(
