@@ -9,10 +9,20 @@ if "foods" not in st.session_state:
     st.session_state.foods = []
 
 # Sidebar navigation
+st.sidebar.title("🍽 FodKer; Food Tracker")
+
+st.sidebar.divider()
+
+st.sidebar.write("Navigate through the app:")
+
 page = st.sidebar.radio(
-    "Navigation",
+    "",
     ["Dashboard", "Add Food Entry", "Food Log", "Nutrition Progress", "Settings", "About"]
 )
+
+st.sidebar.divider()
+
+st.sidebar.caption("Streamlit UI Project")
 
 # ---------------- DASHBOARD ----------------
 if page == "Dashboard":
